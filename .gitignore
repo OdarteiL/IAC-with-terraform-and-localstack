@@ -1,0 +1,16 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Terraform working directory
+.terraform/
+
+# Lambda zip artifact
+lambda_src/*.zip
+
+# Response from lambda invoke
+response.json
+
+# OS
+.DS_Store
